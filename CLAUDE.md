@@ -72,6 +72,9 @@ ssh delivery@starter.lxd
 ~/install.sh
 ```
 
+### Git
+- Jamais de ligne `Co-Authored-By` (ni aucune attribution Claude) dans les messages de commit ou les descriptions de PR.
+
 ## Architecture
 
 ### Spipu Bundle Stack (vendor)
