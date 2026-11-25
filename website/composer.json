@@ -16,6 +16,7 @@
         "ext-zip": "*",
         "doctrine/doctrine-bundle": "*",
         "doctrine/doctrine-migrations-bundle": "*",
+        "doctrine/dbal": "*",
         "doctrine/orm": "*",
         "predis/predis": "*",
         "spipu/configuration-bundle": "*",
@@ -58,7 +59,6 @@
         "twig/twig": "^3.0"
     },
     "require-dev": {
-        "cweagans/composer-patches": "^2.0",
         "deptrac/deptrac": "*",
         "edgedesign/phpqa": "*",
         "php-parallel-lint/php-parallel-lint": "*",
@@ -103,7 +103,7 @@
         },
         "allow-plugins": {
             "composer/package-versions-deprecated": true,
-            "cweagans/composer-patches": true,
+            "cweagans/composer-patches": false,
             "php-http/discovery": true,
             "symfony/flex": true,
             "symfony/runtime": true
@@ -158,11 +158,6 @@
         "symfony": {
             "allow-contrib": false,
             "require": "7.4.*"
-        },
-        "patches": {
-            "consolidation/robo": {
-                "Fix Symfony Console 7.4 Application::add() deprecation": "patches/robo-symfony-console-deprecation.patch"
-            }
         }
     }
 }
