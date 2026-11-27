@@ -73,7 +73,7 @@ ssh delivery@starter.lxd
 ```
 
 ### Git
-- Jamais de ligne `Co-Authored-By` (ni aucune attribution Claude) dans les messages de commit ou les descriptions de PR.
+- Never add a `Co-Authored-By` trailer (or any other Claude attribution) to commit messages or PR descriptions.
 
 ## Architecture
 
